@@ -1,0 +1,248 @@
+{
+  "count": 48,
+  "main": 44,
+  "troubleshooting": 4,
+  "scope": "SHA-256 of cropped or masked PNGs in this release. Files 06 and troubleshooting 03 share a source.",
+  "evidence": [
+    {
+      "file": "screenshots/01_vm_snapshot.png",
+      "description": "Clean Ubuntu recovery point",
+      "sha256": "06362e8aa1f13d13cbd5e98b64922e52b7237c891edff9f2061f9d0fae0d39f6"
+    },
+    {
+      "file": "screenshots/02_suricata_running.png",
+      "description": "Suricata service running",
+      "sha256": "c4857560aa29dd5147ecebf5f4c0a4de9537eaee36a032547eb0bd49f8cadd1e"
+    },
+    {
+      "file": "screenshots/03_rules_loaded.png",
+      "description": "HTTP rule validation / 53,433 loaded, zero failures",
+      "sha256": "9ea19ab55abba4e4e2a6c86990b8f57763cd2b30e11f0ed236d056bcc98fb00a"
+    },
+    {
+      "file": "screenshots/04_http_traffic.png",
+      "description": "HTTP hostname in the event log",
+      "sha256": "023b867aeb510cc27231ee7148856865b7d6342cdbbd56a3b2ea38f249ff9b2b"
+    },
+    {
+      "file": "screenshots/05_network_investigation.png",
+      "description": "Field selection for the HTTP lookup, values withheld",
+      "sha256": "99194f9596a507e30a0e0ec9388b4a2c19b86b0bc2a8cd91ce61d15522f6a630"
+    },
+    {
+      "file": "screenshots/06_custom_detection_rule.png",
+      "description": "Corrected HTTP rule on one physical line",
+      "sha256": "dd7070a66bcd4203df75833469205ede1a8d536caf1c1166b45df623af72e300"
+    },
+    {
+      "file": "screenshots/07_alert_triggered.png",
+      "description": "HTTP 200 and the matching fast.log message",
+      "sha256": "5ee903fefa22e7debeb60d0cee66f0aaa36857a2f8e46d8ada0800916615245e"
+    },
+    {
+      "file": "screenshots/08_alert_json_details.png",
+      "description": "EVE alert with method, status, action and SID",
+      "sha256": "496f958e57c5bc4402bf8b8dacf372b6452b30d1a7d808124a07cd0c218ff5a8"
+    },
+    {
+      "file": "screenshots/09_alert_json_flow.png",
+      "description": "Directional packet and byte totals",
+      "sha256": "8f8a1623ca92ddca52598091693a660621ed35ac9cb29fcf53651deaca130ecf"
+    },
+    {
+      "file": "screenshots/10_tcpdump_capture_summary.png",
+      "description": "tcpdump capture and kernel drop counts",
+      "sha256": "6353a2a7ac2111abf19d52917b981dd9d9bd4de8d093290c8bd897a31d15c103"
+    },
+    {
+      "file": "screenshots/11_tcpdump_http_packets.png",
+      "description": "Decoded TCP flags and HTTP summary",
+      "sha256": "de414ec1f2478739ba73a65ab2bdf4a864cc8df3bafb4da1e7b35eedd9db8d51"
+    },
+    {
+      "file": "screenshots/12_suricata_configured_snapshot.png",
+      "description": "Recovery point after the first alert",
+      "sha256": "31e752dc8c90ac2725000e0150a9c6a0d5a336d9b506da581add4a2413cbcd04"
+    },
+    {
+      "file": "screenshots/13_wireshark_packet_overview.png",
+      "description": "All eleven packets in Wireshark",
+      "sha256": "36c5179ff1361ad6d40cc18bc932dfbdc1211229e0fe7567c33d9e4402a56bec"
+    },
+    {
+      "file": "screenshots/14_wireshark_tcp_syn_flags.png",
+      "description": "Client SYN flag",
+      "sha256": "a5cea8b79bf051dad7ca8cacfd74a00a4fe981b766ddbc987dd1ac2b635b18fe"
+    },
+    {
+      "file": "screenshots/15_wireshark_tcp_syn_ack_flags.png",
+      "description": "Server SYN and ACK flags",
+      "sha256": "73e7a91069934719c56772193deb1d336128899820de5af860d565ffae7ce540"
+    },
+    {
+      "file": "screenshots/16_wireshark_http_head_selected.png",
+      "description": "Frame 4, TCP destination and segment length",
+      "sha256": "3ac6fef1ec51561e5e6221067daba8bf80e495c689cb8acc6fe9264f6f9957e9"
+    },
+    {
+      "file": "screenshots/17_wireshark_http_headers.png",
+      "description": "HEAD request and public example hostname",
+      "sha256": "b8c741129c71c00071c98a885ed9e9360e90cffa072d10ea3706141deb1f0ba0"
+    },
+    {
+      "file": "screenshots/18_wireshark_http_200_response.png",
+      "description": "Response status and elapsed time since frame 4",
+      "sha256": "8c1131b0b3eb08d65afd1262944800cae841697837eff89c0d9ee5f93a59868e"
+    },
+    {
+      "file": "screenshots/19_wireshark_tcp_client_fin_ack.png",
+      "description": "Client FIN and ACK flags",
+      "sha256": "265ecd6fa540616c80d12b91b2022040a0c2c0f6a2ea6b178868b7e272b4eb9d"
+    },
+    {
+      "file": "screenshots/20_wireshark_tcp_server_fin_ack.png",
+      "description": "Server FIN and ACK flags",
+      "sha256": "104bfa0e6ba71e8d014e3fa040897b61bbc943deeebd966932255a0a4ba608d2"
+    },
+    {
+      "file": "screenshots/21_wireshark_follow_tcp_stream.png",
+      "description": "Follow TCP Stream summary, 391 bytes in one turn",
+      "sha256": "3892206ee0cb30d4a65b096bbc6871fee0177faf440445022eec294fe9c6fc95"
+    },
+    {
+      "file": "screenshots/22_virtualbox_host_only_network.png",
+      "description": "VirtualBox host-only network",
+      "sha256": "e2e1b7d837f00b46b85fc9daa6d42231c1f1891a1b2dc1f54d1f9f152958540d"
+    },
+    {
+      "file": "screenshots/23_virtualbox_adapter2_host_only.png",
+      "description": "Second adapter attached to the host-only network",
+      "sha256": "1179ac6f1d51d27294cec230c848aa6d5335a8e4174c76917652efa7497c218b"
+    },
+    {
+      "file": "screenshots/24_virtualbox_adapter2_cable_connected.png",
+      "description": "Virtual cable connected",
+      "sha256": "0b4846489c21ab6382ad32d1bed061f3b0f9913dd4d94fce44598cb6a47a33b7"
+    },
+    {
+      "file": "screenshots/25_ubuntu_host_only_interface_up.png",
+      "description": "Ubuntu interface link state",
+      "sha256": "6dafd1dd790f4718210273bb5a7b29607bcf8bdb288658cd268c6619023f417a"
+    },
+    {
+      "file": "screenshots/26_suricata_hostonly_interface_config.png",
+      "description": "AF_PACKET capture interface",
+      "sha256": "453501ca931de24483b6bdd4541a23c138b89491c27fc996cd4ff9283b180f54"
+    },
+    {
+      "file": "screenshots/27_suricata_hostonly_config_test_passed.png",
+      "description": "Host-only configuration validation",
+      "sha256": "81137c32d885a057ce7e93e60c604518ff44cee51932fa80117bf78f651ec844"
+    },
+    {
+      "file": "screenshots/28_custom_icmp_detection_rule.png",
+      "description": "ICMP echo request signature",
+      "sha256": "0f3f73d14a59d3e8046c8575c874b3e2b47c7e3f591d5674a22070a928eec858"
+    },
+    {
+      "file": "screenshots/29_icmp_rule_config_test_passed.png",
+      "description": "ICMP rule validation / 53,434 loaded, zero failures",
+      "sha256": "fc0376a5a1f48ea8e3657151ba251bfbac8e86195a1e6ce4ad8b412d9934b3ff"
+    },
+    {
+      "file": "screenshots/30_icmp_alert_json_fields.png",
+      "description": "One ICMP alert with type, code and action",
+      "sha256": "172f2d49b6a16817f0eaedf5a7e51dd883c795676b9669103f4fff84feae2272"
+    },
+    {
+      "file": "screenshots/31_wireshark_icmp_echo_request.png",
+      "description": "Four echo request and reply pairs",
+      "sha256": "39ea1e515d73ae88cfa2b90a4899636e46095d0331b70e018857b289ee9b9b69"
+    },
+    {
+      "file": "screenshots/32_wireshark_icmp_echo_reply.png",
+      "description": "First echo reply and its link to frame 1",
+      "sha256": "5a073fb239d448f8fea7409af00e4155f6ab8d179868f2ee62185c99495f6368"
+    },
+    {
+      "file": "screenshots/33_repeated_icmp_corrected_rule.png",
+      "description": "Corrected ICMP frequency rule",
+      "sha256": "bd45e8f79620af7c7ddc4a4114005762c37b6c0ddf09ae2fbeca48c3d41f535c"
+    },
+    {
+      "file": "screenshots/34_repeated_icmp_rule_validation.png",
+      "description": "Frequency rule validation / 53,435 loaded, zero failures",
+      "sha256": "f083be76fccdf36da636dd8147e2b78da40c6075f93a954442c3fbad189c2471"
+    },
+    {
+      "file": "screenshots/35_repeated_icmp_alert_json_fields.png",
+      "description": "One repeated ICMP alert",
+      "sha256": "5555ea35a81850e6718476ae24118db5e117f6d53610c1c088d8b0ac8f41ac64"
+    },
+    {
+      "file": "screenshots/36_virtualbox_three_recovery_snapshots.png",
+      "description": "Snapshot tree after three rules",
+      "sha256": "30ef28e12a8b1c34ff434ad08d2a951589b0237d595e15391702e47597ad1b90"
+    },
+    {
+      "file": "screenshots/37_tcp_syn_rule_added_unvalidated.png",
+      "description": "Fourth rule before configuration testing",
+      "sha256": "646f40f2e32ce6ce4e07baf16a1c9855b5acf0be1b39d5bbbdaf6fd6bb27d64c"
+    },
+    {
+      "file": "screenshots/38_tcp_syn_rule_config_test_passed.png",
+      "description": "TCP rule validation / 53,436 loaded, zero failures",
+      "sha256": "91ce7f7e0682fd86ddc1b2c9f4f6978f8739fcc4843470be362342d367727c38"
+    },
+    {
+      "file": "screenshots/39_tcp_port_probe_results_redacted.png",
+      "description": "Eight Windows connection outcomes",
+      "sha256": "781ec0338069fc8c500d248df07d276b368777c84f17f8d0efa06aece91b14c4"
+    },
+    {
+      "file": "screenshots/40_tcp_syn_alert_cumulative_count.png",
+      "description": "Cumulative message count",
+      "sha256": "bf794756bbcd1b3f08122fdbdcaf731e7447bd07d38e492faabb6e5a9decf7d1"
+    },
+    {
+      "file": "screenshots/41_tcp_syn_alerts_by_minute.png",
+      "description": "Message counts grouped by minute",
+      "sha256": "b9436dfd11b9686ad4e88cbb5f7458d6aa253e105728091434bf65274e6658b2"
+    },
+    {
+      "file": "screenshots/42_tcp_syn_alerts_by_port.png",
+      "description": "TCP alerts grouped by destination port",
+      "sha256": "a4418e52a2386be5c84446ed1f5346f805dcf0ccc1e606f4c0e33fce9b83ee23"
+    },
+    {
+      "file": "screenshots/43_eve_timestamp_and_flow_checks.png",
+      "description": "Event timestamps, interface and distinct flow counts",
+      "sha256": "170c1587a5850d5b0e2678cd77fd6ed0fb61bfaa13447a2d4d0d21c38caab60a"
+    },
+    {
+      "file": "screenshots/44_icmp_recovery_timestamps.png",
+      "description": "December recheck of the last four ICMP alert timestamps",
+      "sha256": "98537aaf26052156e31300df57144664621f7222bcf93b3fef4b7fdf7bc336b2"
+    },
+    {
+      "file": "screenshots/troubleshooting/01_rule_parse_error.png",
+      "description": "Parser errors after a line break",
+      "sha256": "a0bb13114209c497b39575439b1e1c70e91ebf7a280d1f9bac642dd2611070f8"
+    },
+    {
+      "file": "screenshots/troubleshooting/02_newline_troubleshooting.png",
+      "description": "HTTP rule text during troubleshooting",
+      "sha256": "f58fa36e964508eba57cb6d50a465efc88685a50a8a0791aa7423cc367b98cd5"
+    },
+    {
+      "file": "screenshots/troubleshooting/03_corrected_one_line_rule.png",
+      "description": "One-line HTTP rule after correction, same source as 06",
+      "sha256": "dd7070a66bcd4203df75833469205ede1a8d536caf1c1166b45df623af72e300"
+    },
+    {
+      "file": "screenshots/troubleshooting/04_repeated_icmp_rule_seconds_typo.png",
+      "description": "Original repeated ICMP rule with the seconds keyword misspelled",
+      "sha256": "7869316ee1955ed19c33847b68ceca348b82c7bd370f2642675f60fd7904ee1d"
+    }
+  ]
+}
