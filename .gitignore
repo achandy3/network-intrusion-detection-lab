@@ -1,0 +1,16 @@
+# Keep captures, sensor logs and VM data private
+*.pcap*
+*.cap
+*.log*
+eve.json*
+*.vbox*
+*.vdi
+*.vmdk
+*.ova
+*.sav
+*.zip
+*.etl
+.env*
+__pycache__/
+*.pyc
+private/
